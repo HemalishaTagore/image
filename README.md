@@ -1,6 +1,5 @@
 # Ex05 Image Carousel
-## Date:
-
+## Date: 14/12/2026
 ## AIM
 To create a Image Carousel using React 
 
@@ -39,9 +38,54 @@ Use setInterval to call the nextImage() function at regular intervals.
 Clean up the interval when the component unmounts using clearInterval to prevent memory leaks.
 
 ## PROGRAM
+ App.jsx
+```jsx
+import ImageCarousel from "./components/ImageCarousel";
+import "./App.css";
 
+// Sample online image URLs for the carousel
+const SAMPLE_IMAGES = [
+  {
+    url: "https://picsum.photos/id/1015/800/450",
+    title: "River Valley Mountains",
+  },
+  {
+    url: "https://picsum.photos/id/1018/800/450",
+    title: "Misty Mountain Trail",
+  },
+  {
+    url: "https://picsum.photos/id/1036/800/450",
+    title: "Snowy Alpine Peaks",
+  },
+  {
+    url: "https://picsum.photos/id/1039/800/450",
+    title: "Forest Waterfall",
+  },
+  {
+    url: "https://picsum.photos/id/1043/800/450",
+    title: "Autumn Pines & Lake",
+  },
+];
+
+function App() {
+  return (
+    <main className="app-container">
+      <header className="app-header">
+        <h1>Image Carousel in React</h1>
+      </header>
+
+      <ImageCarousel images={SAMPLE_IMAGES} />
+    </main>
+  );
+}
+
+export default App;
+
+```
 
 ## OUTPUT
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8891d525-41eb-4b76-a5db-eef55584355f" />
 
 
 ## RESULT
